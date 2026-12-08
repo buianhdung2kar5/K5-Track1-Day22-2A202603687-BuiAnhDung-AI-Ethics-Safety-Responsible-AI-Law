@@ -22,7 +22,7 @@
 | 2. Stakeholder bị ảnh hưởng | Học sinh có bài bị gắn cờ; giáo viên phải xem xét kết quả; Vanderbilt vận hành công cụ trong môi trường học tập. |
 | 3. Failure mode | **Over reliance (nguy cơ):** coi nhãn detector là kết luận thay vì tín hiệu cần kiểm tra. Vanderbilt cho rằng công cụ không hiệu quả/đáng tin để dùng đánh giá bài; nguồn không xác nhận trường đã kết luận hay kỷ luật học sinh chỉ dựa vào detector. [1] |
 | 4. Layer bắt đầu lỗi | Chưa đủ dữ liệu. Giả thuyết: model/phương pháp phát hiện có thể phân loại nhầm; Vanderbilt nói Turnitin chưa giải thích chi tiết cách detector xác định bài do AI viết. [1] |
-| 5. Harm xảy ra là gì? | **Nguy cơ, chưa xác nhận đã xảy ra tại Vanderbilt:** Học sinh có thể bị nghi oan, phải giải trình hoặc bị ảnh hưởng điểm nếu nhãn bị tin quá mức. Giáo viên có thể tốn công kiểm tra thêm. Vanderbilt nêu lo ngại về riêng tư khi bài nộp được xử lý qua một công ty bên thứ ba. [1] |
+| 5. Harm xảy ra là gì? | **Đều là nguy cơ, nguồn không xác nhận đã xảy ra.** **Học sinh:** có thể bị nghi oan, phải giải trình hoặc bị ảnh hưởng điểm nếu nhãn bị tin quá mức; bài nộp được xử lý qua một công ty bên thứ ba nên có lo ngại về riêng tư. **Giáo viên:** có thể tốn công kiểm tra thêm và đánh giá sai nếu dựa vào nhãn. **Vanderbilt:** có thể bị khiếu nại và mất niềm tin của người học nếu dùng một công cụ chưa rõ cách hoạt động. [1] |
 | 6. Harm lens | Mất cơ hội học tập · tổn hại danh dự · mất riêng tư |
 | 7. Severity | Chưa đủ dữ liệu để đánh giá hậu quả thực tế với học sinh Vanderbilt. |
 | 8. Scale | Vanderbilt ước tính khoảng 750 bài có thể bị gắn nhãn sai trong khối lượng 75.000 bài nếu tỷ lệ 1% được áp dụng; đây không phải số ca đã xác nhận. [1] |

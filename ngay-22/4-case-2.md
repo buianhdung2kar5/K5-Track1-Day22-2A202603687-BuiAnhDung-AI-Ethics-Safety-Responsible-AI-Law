@@ -22,10 +22,10 @@
 | 2. Stakeholder bị ảnh hưởng | Học sinh dự thi; giáo viên và trường; Ofqual và các hội đồng thi. |
 | 3. Failure mode | **Bias/fairness — nguy cơ cần xem xét:** điểm bị điều chỉnh theo thứ hạng và thành tích lịch sử trường; 39% entries thấp hơn đánh giá của giáo viên. Chênh lệch này tự nó chưa chứng minh có thiên lệch hoặc điểm nào sai. [1] |
 | 4. Layer bắt đầu lỗi | Phương pháp tính/model chuẩn hóa; nguồn cho biết kết quả phụ thuộc vào thứ hạng, thành tích lịch sử của trường và kết quả học tập trước đó. [1] |
-| 5. Harm xảy ra là gì? | **Đã xảy ra:** nhiều học sinh nhận điểm tính toán khác điểm giáo viên đề xuất và có lo lắng được báo cáo. **Nguy cơ:** điểm thấp tạm thời có thể làm kế hoạch học tiếp bất định; nguồn không xác nhận trường hợp cụ thể bị mất chỗ học. [1] |
-| 6. Harm lens | Mất cơ hội học tập · căng thẳng · tổn hại danh dự |
-| 7. Severity | Trung bình: điểm ban đầu và sự lo lắng được ghi nhận; hậu quả lâu dài khó đánh giá vì điểm cuối cùng được cấp lại theo mức cao hơn. [1] |
+| 5. Harm xảy ra là gì? | **Học sinh:** đã xảy ra việc nhận điểm tính toán thấp hơn điểm giáo viên đề xuất; nguồn cho rằng nhiều học sinh có thể đã bị căng thẳng (“may have experienced distress”), còn mất chỗ học đại học là nguy cơ chưa được xác nhận. **Giáo viên và trường:** đã xảy ra việc điểm đề xuất bị phương pháp chuẩn hóa hạ xuống; mất niềm tin vào quy trình chấm là nguy cơ. **Ofqual và các hội đồng thi:** đã xảy ra việc phải đổi cách cấp điểm cuối cùng ngày 17/08; tổn hại uy tín là nguy cơ. [1] |
+| 6. Harm lens | Mất cơ hội học tập (nguy cơ) · căng thẳng tâm lý · bất công |
+| 7. Severity | Trung bình: nguồn viết “a large number of A level students may have experienced distress arising from differences between CAGs and calculated grades in summer 2020”; hậu quả lâu dài chưa đo được vì điểm cuối cùng được cấp lại theo mức cao hơn. [1] |
 | 8. Scale | 39% entries có điểm giáo viên cao hơn điểm tính; 10,3% thí sinh có chênh ít nhất 3 bậc tổng cộng. Đây là số liệu của cohort năm 2020. [1] |
 | 9. Probability | Chưa đủ dữ liệu để đánh giá xác suất cho từng học sinh; 39% là tỷ lệ entries có chênh lệch, không phải xác suất cá nhân. [1] |
-| 10. Frequency | Sự kiện thuộc kỳ hè 2020; nguồn không cho biết tần suất lặp lại qua nhiều năm. |
-| 11. Vì sao? | Báo cáo đo được tỷ lệ chênh lệch và quá trình cấp lại điểm, nhưng không xác định điểm đúng cho từng cá nhân hay ảnh hưởng nhập học cụ thể. [1] |
+| 10. Frequency | Chưa đủ dữ liệu để đánh giá. Nguồn chỉ xét kỳ hè 2020, không cho biết tần suất lặp lại qua nhiều năm. [1] |
+| 11. Vì sao? | Severity dựa trên câu nguồn nói về khả năng học sinh bị căng thẳng, Scale dựa trên các tỷ lệ chênh lệch đo được [1]. Probability và Frequency thiếu dữ liệu: nguồn không đưa xác suất cho từng cá nhân, chỉ xét kỳ hè 2020, không xác định điểm đúng cho từng người hay ảnh hưởng nhập học cụ thể. [1] |
